@@ -1,0 +1,44 @@
+{% extends "layout" %}
+
+{% block content %}
+<h1>{{ heading }}</h1>
+
+{% if success %}
+<div class="alert alert-success">
+    {{ message }}
+</div>
+<div style="margin-top: 2rem;">
+    <a href="/" class="btn">Back to Home</a>
+</div>
+{% else %}
+
+{% if error %}
+<div class="alert alert-error">
+    {{ message }}
+</div>
+{% endif %}
+
+<p>Have questions or feedback? We'd love to hear from you! Fill out the form below and we'll get back to you as soon as possible.</p>
+
+<form method="POST" action="/contact/submit" style="margin-top: 2rem;">
+    <div class="form-group">
+        <label for="name">Name *</label>
+        <input type="text" id="name" name="name" required placeholder="Your name">
+    </div>
+    
+    <div class="form-group">
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+    </div>
+    
+    <div class="form-group">
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" required placeholder="Tell us what's on your mind..."></textarea>
+    </div>
+    
+    <button type="submit" class="btn">Send Message</button>
+    <a href="/" style="margin-left: 1rem; color: #667eea; text-decoration: none;">Cancel</a>
+</form>
+
+{% endif %}
+{% endblock %}

@@ -1,0 +1,13 @@
+app:
+  environment: "development"
+  debug: true
+
+server:
+  port: 8080
+
+logging:
+  level: "debug"
+  path: "./examples/storage/logs/app.dev.log"
+
+views:
+  cache: false

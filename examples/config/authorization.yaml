@@ -1,0 +1,25 @@
+# Authorization System Configuration
+# This file configures the authorization system for the Poco Web Framework
+
+authorization:
+  # Cache settings - improve performance by caching authorization decisions
+  cache:
+    enabled: true           # Enable/disable authorization caching
+    ttl: 300               # Time-to-live in seconds (5 minutes)
+    max_size: 10000        # Maximum number of cached decisions
+  
+  # Audit settings - track authorization decisions for security and compliance
+  audit:
+    enabled: true          # Enable/disable audit logging
+    log_granted: false     # Log successful authorizations (false = only log denials)
+    retention_days: 90     # How long to keep audit logs (days)
+  
+  # Permission settings
+  permissions:
+    separator: "."         # Separator for permission format (e.g., "posts.create")
+    # Default permissions granted to all authenticated users
+    default_permissions: "profile.read, profile.update"
+  
+  # Error message settings
+  errors:
+    verbose: false         # Show detailed error messages (set to true in development)

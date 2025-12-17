@@ -1,0 +1,30 @@
+{% extends "layout" %}
+
+{% block content %}
+<h1>{{ heading }}</h1>
+<p>{{ message }}</p>
+
+<div style="margin-top: 2rem; padding: 1.5rem; background-color: #f7fafc; border-radius: 8px; border-left: 4px solid #667eea;">
+    <h3>Framework Features</h3>
+    <ul style="margin-left: 1.5rem; margin-top: 1rem;">
+        <li>MVC Architecture with Front Controller pattern</li>
+        <li>Flexible routing with parameter extraction</li>
+        <li>Template engine with layouts and partials</li>
+        <li>Active Record ORM for database operations</li>
+        <li>Session management with multiple storage backends</li>
+        <li>Built-in security (XSS filtering, CSRF protection)</li>
+        <li>Configuration management (YAML, JSON, TOML)</li>
+        <li>Service container with dependency injection</li>
+    </ul>
+</div>
+
+<div style="margin-top: 2rem; padding: 1rem; background-color: #edf2f7; border-radius: 4px;">
+    <p><strong>Framework Version:</strong> {{ framework_version }}</p>
+    <p><strong>Page Views (Session):</strong> {{ page_views }}</p>
+</div>
+
+<div style="margin-top: 2rem;">
+    <a href="/about" class="btn">Learn More</a>
+    <a href="/contact" class="btn" style="margin-left: 1rem;">Contact Us</a>
+</div>
+{% endblock %}

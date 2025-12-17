@@ -1,0 +1,57 @@
+{% extends "layout" %}
+
+{% block content %}
+<h1>{{ heading }}</h1>
+<p>{{ description }}</p>
+
+<div style="margin-top: 2rem;">
+    <h2>What is Poco Web Framework?</h2>
+    <p>
+        Poco Web Framework is a modern, high-performance web application framework built on top of the 
+        powerful Poco C++ Libraries. It brings the elegance of modern web frameworks to C++, providing 
+        developers with a clean MVC architecture and comprehensive tooling for building web applications.
+    </p>
+</div>
+
+<div style="margin-top: 2rem;">
+    <h2>Key Components</h2>
+    
+    <div style="margin-top: 1rem; padding: 1rem; background-color: #f7fafc; border-radius: 4px;">
+        <h3>🎯 Front Controller</h3>
+        <p>Central request dispatcher that coordinates all HTTP request processing through a unified pipeline.</p>
+    </div>
+    
+    <div style="margin-top: 1rem; padding: 1rem; background-color: #f7fafc; border-radius: 4px;">
+        <h3>🛣️ Router</h3>
+        <p>Flexible URL routing system with parameter extraction and HTTP method constraints.</p>
+    </div>
+    
+    <div style="margin-top: 1rem; padding: 1rem; background-color: #f7fafc; border-radius: 4px;">
+        <h3>🎨 View Engine</h3>
+        <p>Template rendering with variable injection, layouts, and partial views for clean HTML generation.</p>
+    </div>
+    
+    <div style="margin-top: 1rem; padding: 1rem; background-color: #f7fafc; border-radius: 4px;">
+        <h3>💾 ORM Layer</h3>
+        <p>Active Record pattern with fluent query builder for intuitive database operations.</p>
+    </div>
+    
+    <div style="margin-top: 1rem; padding: 1rem; background-color: #f7fafc; border-radius: 4px;">
+        <h3>🔒 Security</h3>
+        <p>Built-in XSS filtering, CSRF protection, and input sanitization to keep your application secure.</p>
+    </div>
+</div>
+
+<div style="margin-top: 2rem;">
+    <h2>Why C++?</h2>
+    <p>
+        C++ offers unmatched performance and control, making it ideal for high-throughput web services,
+        real-time applications, and systems where efficiency is critical. With Poco Web Framework, you
+        get the power of C++ with the convenience of modern web development patterns.
+    </p>
+</div>
+
+<div style="margin-top: 2rem;">
+    <a href="/" class="btn">Back to Home</a>
+</div>
+{% endblock %}

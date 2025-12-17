@@ -1,0 +1,36 @@
+# Authentication Configuration Example
+# This file demonstrates all available authentication configuration options
+
+authentication:
+  # Session settings
+  session:
+    key_name: "user_id"  # Session key for storing authenticated user ID
+  
+  # Cookie settings for remember-me functionality
+  cookie:
+    remember_me_name: "remember_me"  # Cookie name for remember-me token
+    remember_me_lifetime: 2592000    # Token lifetime in seconds (30 days)
+    secure: true                      # Send cookie only over HTTPS
+    http_only: true                   # Prevent JavaScript access to cookie
+  
+  # Password hashing settings
+  password:
+    algorithm: "bcrypt"  # Hashing algorithm: "bcrypt" or "argon2"
+    cost: 12             # Cost factor (4-31): higher = more secure but slower
+  
+  # Route configuration
+  routes:
+    login: "/login"                    # Login page route
+    logout: "/logout"                  # Logout endpoint route
+    post_login_redirect: "/dashboard"  # Redirect after successful login
+    post_logout_redirect: "/"          # Redirect after logout
+  
+  # Rate limiting to prevent brute force attacks
+  rate_limiting:
+    max_attempts: 5              # Maximum failed login attempts before rate limiting
+    backoff_strategy: "exponential"  # Backoff strategy: "linear" or "exponential"
+    reset_timeout: 900           # Time in seconds before counters reset (15 minutes)
+  
+  # Account locking settings
+  account:
+    soft_lock_duration: 1800  # Duration in seconds for temporary account locks (30 minutes)

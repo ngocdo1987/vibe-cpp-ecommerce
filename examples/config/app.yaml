@@ -1,0 +1,41 @@
+app:
+  name: "Poco Web Framework Example"
+  environment: "production"
+  debug: false
+
+server:
+  host: "0.0.0.0"
+  port: 8080
+  threads: 4
+  maxQueued: 100
+  timeout: 60
+
+database:
+  driver: "sqlite"
+  host: "localhost"
+  port: 3306
+  database: "example"
+  username: "root"
+  password: ""
+
+session:
+  driver: "file"
+  lifetime: 3600
+  path: "./examples/storage/sessions"
+
+security:
+  csrf_protection: true
+  xss_filtering: true
+
+logging:
+  level: "info"
+  path: "./examples/storage/logs/app.log"
+  rotation: "daily"
+
+views:
+  path: "./examples/views"
+  cache: true
+
+uploads:
+  path: "./examples/storage/uploads"
+  max_size: 10485760  # 10MB in bytes
